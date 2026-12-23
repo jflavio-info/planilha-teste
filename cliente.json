@@ -1,0 +1,16 @@
+{
+  "client_id": "https://jflavio-info.github.io/planilha-teste/cliente.json",
+  "client_name": "Planilha (teste)",
+  "redirect_uris": [
+    "https://script.google.com/macros/d/1RneOpi6NRmGbWq4thY8AEp3DnNXP5qEQp7MrCGel1-tUPRJN3xpB_BHK/usercallback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access"
+}
